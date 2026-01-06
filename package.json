@@ -1,0 +1,11 @@
+{
+  "dependencies": {
+    "@tailwindcss/cli": "^4.1.18",
+    "tailwindcss": "^4.1.18"
+  },
+  "devDependencies": {
+    "@hint/hint-no-inline-styles": "^1.0.19",
+    "daisyui": "^5.5.14",
+    "hint": "^7.1.13"
+  }
+}
